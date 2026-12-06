@@ -6,7 +6,7 @@ repos:
   - id: trailing-whitespace
   - id: check-toml
 - repo: https://github.com/python-jsonschema/check-jsonschema
-  rev: 39478bf2c099a58683d3f1aedf675105318b078d  # frozen: 0.39.0
+  rev: d1da4c0f8c655437c971dd11256394e34b4dbedd  # frozen: 0.40.0
   hooks:
     - id: check-dependabot
     - id: check-github-workflows
@@ -18,7 +18,7 @@ repos:
   -   id: reorder-python-imports
 
 - repo: https://github.com/psf/black
-  rev: 258e7dbf348bc23cb70b8cdf693481c04634ebcc  # frozen: 26.10.1
+  rev: d90b523343f036139c25bec90a5f3cc13945b33f  # frozen: 26.12.0
   hooks:
   -   id: black
 
